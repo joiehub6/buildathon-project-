@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustLens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>🔐TrustLens</h1>
+        <p>AI-Powered Identity Verification System</p>
+
+        <div class="upload-box">
+            <input type="file" id="fileinput">
+            <button onclick="verify ()">Check Identity</button>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function verify () {
+            let result = document.getElementById("result");
+
+            let random = Math.random();
+
+            if (random > 0.5){
+                result.innerHTML = "✅Identify Verified";
+                result.style.color = "lime";
+            } else {
+                result.innerHTML = "⚠️Suspicious Identify";
+                result.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>

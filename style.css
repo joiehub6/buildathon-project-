@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: red;
+    text-shadow: 0 0 20px red;
+}
+
+p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.upload-box {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkred;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+}
